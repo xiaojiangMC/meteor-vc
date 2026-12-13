@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.vcaddon.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "MixinPlayerEntity",
+    "MixinElytra",
+    "MixinSoundEngine"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
