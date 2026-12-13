@@ -1,0 +1,11 @@
+package com.vcaddon.modules;
+
+import meteordevelopment.meteorclient.settings.BoolSetting;
+import meteordevelopment.meteorclient.settings.SettingGroup;
+import meteordevelopment.meteorclient.systems.modules.Module;
+
+public class SlimeElytraFly extends Module {
+    public SlimeElytraFly() {
+        super("slime-elytra-fly", "高仿 slime 甲飞，消耗鞘翅耐久");
+    }
+}
